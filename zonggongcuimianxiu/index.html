@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻催眠修仙界_总攻催眠修仙界设定解析_总攻催眠修仙界同人创作指南</title>
+<meta name="description" content="总攻催眠修仙界主题站，解析总攻催眠修仙界的世界观设定、功法体系、人物关系与同人创作要点，提供角色速查与创作者交流入口。">
+<meta name="keywords" content="总攻催眠修仙界,总攻催眠修仙界设定,总攻催眠修仙界同人,催眠修仙流">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3fd0;
+  --brand-dark:#3a2690;
+  --brand-light:#a897ff;
+  --accent:#e8577a;
+  --ink:#1b1a2e;
+  --ink-soft:#4a4863;
+  --paper:#f4f2ff;
+  --card:#ffffff;
+  --line:#ddd8f5;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,38,144,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--paper);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-light);color:#fff}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 80% -10%,#7a5cf0,transparent),
+             linear-gradient(135deg,#2c1b6e 0%,#4b2fbd 55%,#6b3fd4 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:480px;height:480px;
+  background:radial-gradient(circle,rgba(232,87,122,.55),transparent 65%);
+  filter:blur(6px);pointer-events:none;
+}
+.hero .wrap{padding:clamp(3rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;max-width:22ch}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);max-width:60ch;color:#e9e4ff;margin:0 0 1.8rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d43f66;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div{min-width:110px}
+.hero-stats strong{display:block;font-size:1.6rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#cfc6ff}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(58,38,144,.16)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.card .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;background:#efeaff;color:var(--brand-dark);margin-bottom:.6rem}
+
+/* featured split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);margin-top:0}
+.split p{color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* filter + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.95rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(91,63,208,.16)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem}
+.entry-card h3{font-size:1.02rem}
+.entry-foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffe9ef;border-color:var(--accent);color:#c02d52;font-weight:700}
+.icon-btn.saved{background:#efeaff;border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;margin-bottom:.8rem;
+}
+.faq summary{
+  cursor:pointer;padding:1rem 0;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* quote / note */
+.note{
+  background:linear-gradient(135deg,#efeaff,#fff);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1.3rem 1.5rem;color:var(--ink-soft);font-size:.96rem;
+}
+.note strong{color:var(--brand-dark)}
+
+/* footer */
+footer.site{
+  background:#1b1440;color:#c9c1f5;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer.site p{font-size:.9rem;margin:0 0 .6rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{font-size:.9rem;margin-bottom:.45rem}
+footer.site a{color:#c9c1f5}
+footer.site a:hover{color:#fff}
+.fbar{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);
+  background:#1b1440;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  z-index:200;transition:transform .3s ease;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+#toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  place-items:center;box-shadow:0 8px 22px rgba(58,38,144,.35);z-index:120;
+}
+#toTop.show{display:grid}
+
+/* media queries */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  footer.site .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      padding:1rem;display:none;box-shadow:0 12px 24px rgba(58,38,144,.12)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .hero-stats{gap:1.4rem}
+  footer.site .fgrid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .btn{padding:.7rem 1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">攻</span>总攻催眠修仙界</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+    <nav id="siteNav">
+      <ul>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#system">功法体系</a></li>
+        <li><a href="#cast">人物速查</a></li>
+        <li><a href="#chapter">创作脉络</a></li>
+        <li><a href="#guide">写作指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>总攻催眠修仙界：一场以心神为战场的仙途设定</h1>
+      <p class="lead">在总攻催眠修仙界里，境界不再只由灵气多寡决定，心神强度与意志攻防成为新的分水岭。本站围绕总攻催眠修仙界的设定逻辑、功法归类、人物关系网与同人创作方法展开梳理，帮助读作者快速进入这片以心念交锋的修真世界。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#cast">查看人物速查</a>
+        <a class="btn btn-ghost" href="#guide">进入写作指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>九重</strong><span>心境阶位划分</span></div>
+        <div><strong>五脉</strong><span>催眠流派分支</span></div>
+        <div><strong>二十余</strong><span>核心人物档案</span></div>
+        <div><strong>持续</strong><span>设定补完与更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Worldview</span>
+        <h2>总攻催眠修仙界的世界观底色</h2>
+        <p>总攻催眠修仙界并非单纯的战斗修仙，它把“神识压服”与“心念引导”编码成一套可循序修习的体系，让角色之间的强弱关系同时体现为境界差距与心理博弈。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h2>灵脉为骨，心神为纲</h2>
+          <p>在总攻催眠修仙界的设定里，天地间流动的灵脉只提供修炼的燃料，真正划分上下的是识海的开阔程度与心念的稳定度。宗门考核弟子时，往往先测识海宽度，再验心念是否会被外界杂念牵动。识海狭窄者，即便灵力充盈，也容易在心念交锋中被反噬；识海宽阔者，则能从纷乱的环境里提取可用信息，反客为主。</p>
+          <p>这套规则让总攻催眠修仙界的修行节奏更偏向长期的沉淀：闭关、观想、整理记忆、修补心防，这些往常被视为辅助的手段，在这里被摆到了台面中央。与之配套的是“心印”制度，修士可将自身意志刻入符纹，形成可复用的引导效果，但也因此承担反噬风险。</p>
+          <p>地域方面，故事常发生于临渊、青梧、无相海三处灵脉交汇带。临渊偏重矿脉与体修，青梧主掌典籍与心法传承，无相海则以漂浮岛屿收容散修。三地之间的摩擦，构成了总攻催眠修仙界多数剧情的推动力。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=60" alt="总攻催眠修仙界中云雾缭绕的仙山灵脉景观">
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">System</span>
+        <h2>五脉功法与心印九重</h2>
+        <p>为了让总攻催眠修仙界的力量体系有清晰的辨识度，功法被归入“五脉”，每一脉对应一种心神介入方式，也对应不同的使用代价。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">五脉之一</span>
+          <h3>照影脉</h3>
+          <p>以镜像般的心念复制对方情绪起伏，擅长在对话中摸清对手底牌。修行者需长时间保持情绪中立，否则容易被复制来的情绪污染。照影脉弟子多出没于青梧书院的辩论台。</p>
+        </article>
+        <article class="card">
+          <span class="tag">五脉之一</span>
+          <h3>叩心脉</h3>
+          <p>通过规律的语声与手势制造节奏，使对方进入易受影响的状态。此法见效慢，却极为稳定，适合长时间谈判或审讯场景。叩心脉的传人对节拍极其敏感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">五脉之一</span>
+          <h3>沉渊脉</h3>
+          <p>以自身识海为容器，将他人心念暂存并梳理。若承载过多，会出现记忆错位。沉渊脉修士普遍寡言，是总攻催眠修仙界最容易被误解的一支。</p>
+        </article>
+        <article class="card">
+          <span class="tag">五脉之一</span>
+          <h3>燃灯脉</h3>
+          <p>以强烈的意志点亮符印，短时间强行扩大心念影响范围。威力最大，代价也最大，常用于突围与断后。燃灯脉的符印被称为“灯芯”，一旦燃尽需重新凝炼数月。</p>
+        </article>
+        <article class="card">
+          <span class="tag">五脉之一</span>
+          <h3>归墟脉</h3>
+          <p>反向操作，专门瓦解他人施加的心念影响，是天然的克制者。归墟脉修士多游走于势力之间，充当调解者，但也有从中牟利者。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阶位说明</span>
+          <h3>心印九重</h3>
+          <p>从第一重“定念”到第九重“无相”，每重都有明确的检验标准。多数剧情发生在第三至第六重之间，因为此区间既保留成长空间，又足以展开复杂的心念攻防。</p>
+        </article>
+      </div>
+      <div class="note" style="margin-top:1.6rem">
+        <strong>设定要点：</strong>总攻催眠修仙界强调“可验证”。任何一次心念交锋都应能回溯到识海宽度、心印阶位与功法克制关系，避免出现无来由的压制。这条原则既是设定的自洽基础，也是写作时控制节奏的抓手。
+      </div>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Characters</span>
+        <h2>人物速查与筛选</h2>
+        <p>在总攻催眠修仙界的故事里，人物往往既是战力的载体，也是心念的具象。以下档案支持关键词搜索与标签筛选，点击心形可标记喜欢的人物。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="castSearch" placeholder="输入人物名、流派或特征，例如：照影、临渊" aria-label="搜索总攻催眠修仙界人物">
+        </div>
+        <div class="chips" id="castChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="照影">照影脉</button>
+          <button class="chip" data-filter="叩心">叩心脉</button>
+          <button class="chip" data-filter="沉渊">沉渊脉</button>
+          <button class="chip" data-filter="燃灯">燃灯脉</button>
+          <button class="chip" data-filter="归墟">归墟脉</button>
+        </div>
+      </div>
+      <p class="result-note" id="castNote">当前显示全部 8 位人物档案。</p>
+      <div class="grid g4" id="castGrid">
+        <article class="card entry-card" data-tags="照影 临渊" data-name="沈砚之">
+          <span class="tag">照影脉</span>
+          <h3>沈砚之</h3>
+          <p>临渊矿脉出身，识海宽广却常年压抑情绪。擅长复刻对手的情绪波形，在谈判桌上极难被读到真实意图。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="128">♥ <span>128</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="叩心 青梧" data-name="苏令仪">
+          <span class="tag">叩心脉</span>
+          <h3>苏令仪</h3>
+          <p>青梧书院教习，以节拍与语声见长。她相信任何心念都可以被耐心地引导至稳定状态，是书院里最受欢迎的老师。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="96">♥ <span>96</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="沉渊 无相海" data-name="顾行舟">
+          <span class="tag">沉渊脉</span>
+          <h3>顾行舟</h3>
+          <p>无相海散修，寡言少语，识海如深井。为他人承接心念时从不追问缘由，也因此背负了不少本不属于他的记忆。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="74">♥ <span>74</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="燃灯 临渊" data-name="闻人靖">
+          <span class="tag">燃灯脉</span>
+          <h3>闻人靖</h3>
+          <p>临渊护矿队队长，性格直烈。燃灯脉的爆发力在他身上体现得最为极端，一次突围可以点亮七枚灯芯。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="155">♥ <span>155</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="归墟 青梧" data-name="温黎">
+          <span class="tag">归墟脉</span>
+          <h3>温黎</h3>
+          <p>游走于三方势力之间的调解者，擅长瓦解他人施加的心念。她的立场始终模糊，却总在关键时刻出面收拾残局。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="63">♥ <span>63</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="照影 青梧" data-name="叶知秋">
+          <span class="tag">照影脉</span>
+          <h3>叶知秋</h3>
+          <p>书院最年轻的辩手，情绪中立训练尚未完成，常在复制他人情绪后出现短暂失神，是成长线最明显的角色。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="41">♥ <span>41</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="叩心 无相海" data-name="白翊">
+          <span class="tag">叩心脉</span>
+          <h3>白翊</h3>
+          <p>无相海的稽查使，以规律的叩击声制造稳定节奏，擅长在审讯中让对方主动开口，是各方都忌惮的人物。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="88">♥ <span>88</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card entry-card" data-tags="归墟 临渊" data-name="洛清川">
+          <span class="tag">归墟脉</span>
+          <h3>洛清川</h3>
+          <p>临渊药庐主人，以心念瓦解之术辅助疗伤。他坚信心防与身体一样需要日常打理，常被误认为只是普通医修。</p>
+          <div class="entry-foot">
+            <button class="icon-btn like" data-count="52">♥ <span>52</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapter">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>总攻催眠修仙界的创作脉络</h2>
+        <p>从设定成形到群像铺开，这条脉络记录了总攻催眠修仙界在读者讨论中逐步补完的过程，也方便新读者按时间顺序理解设定演变。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>雏形阶段：心念作为独立力量</h3>
+          <p>最早期的讨论集中在“神识能否直接作用于他人意志”这一命题上。经过多轮梳理，识海宽度、心印阶位与反噬代价三项要素被固定下来，成为总攻催眠修仙界后续一切设定的地基。</p>
+        </li>
+        <li>
+          <h3>拓展阶段：五脉分立</h3>
+          <p>随着人物增多，单一的“心念压制”显然无法承载不同性格的角色。照影、叩心、沉渊、燃灯、归墟五脉由此分立，每脉都有明确的优势场景与代价，人物之间的克制关系也随之清晰。</p>
+        </li>
+        <li>
+          <h3>群像阶段：三地势力成形</h3>
+          <p>临渊的矿脉冲突、青梧的书院辩论、无相海的散修秩序，三段叙事线并行推进，让总攻催眠修仙界从设定集变成了可持续展开的故事空间。</p>
+        </li>
+        <li>
+          <h3>细化阶段：日常与代价</h3>
+          <p>近期的补完集中在角色的日常细节上：心防维护、灯芯凝炼、记忆整理，这些看似琐碎的环节让设定更具生活质感，也让每一次心念交锋的胜利更有分量。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2>同人创作与设定写作指南</h2>
+        <p>写总攻催眠修仙界的同人并不难，难的是让心念交锋有逻辑、让角色行为有代价。下面几条经验来自长期整理与读者反馈。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>先定阶位，再写交锋</h3>
+          <p>动笔前先确认双方的心印阶位与流派克制，交锋的结果就有了大致框架。避免临时拔高强度导致前后矛盾，这是总攻催眠修仙界写作里最常见的失误。</p>
+        </article>
+        <article class="card">
+          <h3>让代价落在日常</h3>
+          <p>心念被扰乱后，角色会在睡眠、饮食、专注力上出现细微变化。把这些后遗症写进日常段落，比直接描写战况更能让读者相信设定的重量。</p>
+        </article>
+        <article class="card">
+          <h3>克制对白里的解释</h3>
+          <p>人物不必向读者解释自己的功法原理。通过动作、停顿与旁人反应暗示即可，留白反而让心念攻防更具张力。</p>
+        </article>
+        <article class="card">
+          <h3>善用地域差异</h3>
+          <p>临渊人重实干、青梧人重思辨、无相海人重权衡。同一场冲突放在三地会呈现完全不同的解决方式，这是拓展剧情最省力的方法。</p>
+        </article>
+        <article class="card">
+          <h3>群像要各有立场</h3>
+          <p>五脉人物对同一事件应有不同判断。让归墟脉与燃灯脉围绕“是否该出手”产生分歧，故事就有了天然的推进力。</p>
+        </article>
+        <article class="card">
+          <h3>更新设定时留钩子</h3>
+          <p>新增功法或地标时，尽量与既有条目产生关联。一个小的关联点，就足以让读者继续讨论总攻催眠修仙界的下一轮补完。</p>
+        </article>
+      </div>
+      <div class="note" style="margin-top:1.6rem">
+        <strong>提示：</strong>本站内容为总攻催眠修仙界的设定整理与写作参考，人物与事件均为虚构创作素材，欢迎读者在此基础上继续发挥。若发现设定冲突，可在下方问答区或页脚联系方式反馈。
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于总攻催眠修仙界最常见的疑问，这里做了集中答复，点击条目即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>总攻催眠修仙界的“总攻”指的是什么？</summary>
+          <p>在设定语境中，“总攻”描述的是心念交锋中始终占据主动的一方。它不代表绝对的武力压制，而是说明该角色能在对话与交锋中持续掌握节奏、把握对方的心理动向，因而在双人互动与群像冲突中都处于主导位置。</p>
+        </details>
+        <details>
+          <summary>心印九重之间差距有多大？</summary>
+          <p>相邻两重的差距主要体现在识海的稳定度与心印的凝实程度上，通常需要数年苦修才能跨越。跨两重以上的交锋，低阶者很难靠技巧弥补，这也是为什么多数剧情集中在第三到第六重之间。</p>
+        </details>
+        <details>
+          <summary>五脉之间是否存在绝对克制？</summary>
+          <p>不存在绝对克制。归墟脉对心神影响有天然的瓦解优势，但面对燃灯脉的高强度爆发，若来不及建立防御仍会落败。总攻催眠修仙界的设计强调的是“条件克制”而非“绝对克制”。</p>
+        </details>
+        <details>
+          <summary>新手作者应该从哪个角色写起？</summary>
+          <p>建议从叶知秋或洛清川入手。前者的成长线清晰，情绪中立训练尚未完成，容易写出观察视角；后者以疗伤为业，适合在低冲突场景中自然带出设定细节。</p>
+        </details>
+        <details>
+          <summary>本站内容会持续更新吗？</summary>
+          <p>会。人物档案、功法条目与创作指南都会随讨论进展补充。最近一次疏理补入了染尘、青枝、拂霜等角色的档案，后续还会继续完善地标与符纹资料。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>总攻催眠修仙界</h4>
+        <p>专注整理总攻催眠修仙界的世界观设定、功法体系、人物关系与同人创作方法，为读作者提供可查证的参考素材。</p>
+        <p>本站内容为虚构创作素材，仅供阅读与写作参考。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#world">世界观底色</a></li>
+          <li><a href="#system">五脉与心印</a></li>
+          <li><a href="#cast">人物速查</a></li>
+          <li><a href="#guide">写作指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">设定写作经验</a></li>
+          <li><a href="#chapter">创作脉络</a></li>
+          <li><a href="mailto:hello@zonggong-cuimian.example">投稿与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbar">
+      <span>© 2026 总攻催眠修仙界 · 设定整理与创作参考</span>
+      <span>关键词：总攻催眠修仙界 · 催眠修仙 · 五脉心印</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"总攻催眠修仙界",
+  "url":"https://zonggong-cuimian.example/",
+  "description":"总攻催眠修仙界主题站，解析总攻催眠修仙界的世界观设定、功法体系、人物关系与同人创作要点。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://zonggong-cuimian.example/#cast",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var grid=document.getElementById('castGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.entry-card'));
+  var searchInput=document.getElementById('castSearch');
+  var castNote=document.getElementById('castNote');
+  var chips=document.getElementById('castChips');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var name=(card.dataset.name||'').toLowerCase();
+      var tags=(card.dataset.tags||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchKw=!kw||name.indexOf(kw)>-1||tags.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var matchTag=currentFilter==='all'||tags.indexOf(currentFilter.toLowerCase())>-1;
+      var show=matchKw&&matchTag;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    castNote.textContent=visible===0?'没有匹配的人物档案，请调整关键词或切换标签。':'当前显示 '+visible+' 位人物档案。';
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentFilter=btn.dataset.filter;
+    applyFilter();
+  });
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var num=parseInt(likeBtn.dataset.count,10)||0;
+      var span=likeBtn.querySelector('span');
+      var liked=likeBtn.classList.toggle('liked');
+      num=liked?num+1:num-1;
+      likeBtn.dataset.count=num;
+      if(span)span.textContent=num;
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏该人物档案':'已取消收藏');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
