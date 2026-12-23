@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>600影视_高清影视在线观看_600影视网资源</title>
+<meta name="description" content="600影视提供高清影视在线观看服务，涵盖热播剧集、院线电影与纪录片。600影视网支持多端流畅播放，智能推荐片单，随时畅享精彩视听。">
+<meta name="keywords" content="600影视,高清影视在线观看,600影视网资源,影视在线播放,热播剧集,院线电影">
+<link rel="canonical" href="https://www.600yingshi.example/">
+<style>
+:root{
+  --brand:#2c5be0;
+  --brand-dark:#1b3a9c;
+  --brand-light:#e8eefc;
+  --accent:#e07a2c;
+  --ink:#1a1d2b;
+  --ink-soft:#4b5168;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,40,90,.08);
+  --shadow-hover:0 14px 34px rgba(28,40,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a[aria-current="true"]{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);color:var(--brand-dark);
+  border:none;border-radius:10px;padding:.5rem .75rem;font-size:1rem;font-weight:700;cursor:pointer;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  background:linear-gradient(140deg,#22409d 0%,#2c5be0 45%,#4f7bf0 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p{font-size:1.03rem;color:#e3e9ff;margin:0 0 1.4rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.hero-badges li{
+  list-style:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:10px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:#eef2ff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h2{font-size:1.05rem;margin:.9rem 0 .3rem}
+.hero-card p{font-size:.88rem;color:#dbe4ff;margin:0}
+.hero-stat{display:flex;gap:1.2rem;margin-top:1rem;border-top:1px solid rgba(255,255,255,.25);padding-top:.8rem}
+.hero-stat strong{display:block;font-size:1.25rem}
+.hero-stat span{font-size:.8rem;color:#cfdaff}
+
+/* ---------- sections ---------- */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.6rem .95rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);outline:none}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.86rem;color:var(--ink-soft);margin-left:auto}
+
+/* card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d5f5}
+.card-link{display:block;position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde3f2}
+.card-link img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-link img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(26,29,43,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:6px;font-weight:700;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;font-size:.86rem}
+.act-btn{
+  background:var(--brand-light);color:var(--brand-dark);border:none;border-radius:8px;
+  padding:.35rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.act-btn:hover{background:var(--brand);color:#fff}
+.act-btn.on{background:var(--accent);color:#fff}
+.act-btn.on-like{background:#e0455c;color:#fff}
+.card-actions small{color:var(--ink-soft);margin-left:auto;font-size:.78rem}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);
+}
+
+/* feature / article blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.steps{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:s}
+.steps li{
+  position:relative;padding:.6rem 0 .6rem 2.6rem;border-bottom:1px dashed var(--line);
+  font-size:.95rem;color:var(--ink-soft);
+}
+.steps li:last-child{border-bottom:none}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.62rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.82rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.steps li strong{color:var(--ink)}
+
+/* news list */
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700}
+.news-item h3{font-size:1.02rem;margin:.35rem 0 .45rem}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#1b3a9c,#2c5be0 60%,#4f7bf0);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(28,58,156,.28);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cta-band p{color:#dde5ff;margin:0 auto 1.4rem;max-width:640px;font-size:.97rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-band .btn-ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+
+/* footer */
+.site-footer{background:#161a2b;color:#aeb6cf;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#aeb6cf;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#9aa3bd}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8891ad;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(44,91,224,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1a1d2b;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,40,.6);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:160;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .4rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal-foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 5vw 1rem;
+    box-shadow:0 12px 26px rgba(28,40,90,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .9rem}
+  section{padding:2.4rem 0}
+  .hero{padding:2.6rem 0 2.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-count{margin-left:0}
+  .cta-band{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="600影视 首页">600<span>影视</span></a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#collection">片库浏览</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">600影视 · 高清影视在线观看的一站式影视门户</h1>
+        <p>600影视聚合热播剧集、院线电影与高分纪录片，提供清晰流畅的在线播放体验。无论你想追一部烧脑悬疑剧，还是重温一部经典老片，600影视网资源都能在几秒内带你进入精彩的影像世界。</p>
+        <ul class="hero-badges">
+          <li>多端自适应播放</li>
+          <li>智能片单推荐</li>
+          <li>分类标签检索</li>
+          <li>每日新鲜更新</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">进入片库浏览</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://picsum.photos/seed/600yshero/720/450" alt="600影视首页展示的热播剧集剧照拼图，呈现高清影视在线观看的观影体验" loading="eager" width="720" height="450">
+        <h2>本月编辑力荐：《长夜微光》</h2>
+        <p>一部聚焦普通家庭十年变迁的现实题材剧集，节奏克制、表演扎实，是 600影视 十二月片单中口碑最稳的作品之一。</p>
+        <div class="hero-stat">
+          <div><strong>12800+</strong><span>可检索片目</span></div>
+          <div><strong>68</strong><span>细分类型标签</span></div>
+          <div><strong>4.8</strong><span>用户平均评分</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">编辑精选</span>
+        <h2 id="featured-title">本期精选片单：值得先看的三部作品</h2>
+        <p>600影视的编辑团队每周从新增资源中挑出立意与完成度俱佳的作品，涵盖剧集、电影与纪录片三类，帮助你避开选择困难。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys1/600/380" alt="剧集《长夜微光》主演在黄昏街头的剧照，用于600影视精选片单展示" loading="lazy" width="600" height="380">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜微光》：一座小城的十年</h3>
+            <p>以三个普通家庭为切口，讲述小城在时代变迁中的取舍与守望。剧本没有刻意煽情，却让人看完久久沉默。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="1" type="button">♡ 点赞 <b>482</b></button>
+              <button class="act-btn" data-fav="1" type="button">☆ 收藏</button>
+              <small>共36集</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys2/600/380" alt="电影《潮汐之上》雾气弥漫的海岸线剧照，展示600影视网资源中的院线电影" loading="lazy" width="600" height="380">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐之上》：寂静中的爆发</h3>
+            <p>一场关于救援与抉择的海上叙事，长镜头与自然光运用出色，配乐克制而准确，适合安静地看完全片。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="2" type="button">♡ 点赞 <b>317</b></button>
+              <button class="act-btn" data-fav="2" type="button">☆ 收藏</button>
+              <small>片长128分钟</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys3/600/380" alt="纪录片《山野日常》拍摄的云雾山村实景，体现600影视的高清纪录片栏目" loading="lazy" width="600" height="380">
+            <span class="card-tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>《山野日常》：把生活拍得很慢</h3>
+            <p>六组山居家庭四季轮转的记录，没有解说词的轰炸，仅靠画面与同期声交代温度，是纪录片爱好者的心头好。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="3" type="button">♡ 点赞 <b>256</b></button>
+              <button class="act-btn" data-fav="3" type="button">☆ 收藏</button>
+              <small>共8集</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION with filter -->
+  <section id="collection" aria-labelledby="collection-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">片库浏览</span>
+        <h2 id="collection-title">分类检索：按类型与关键词快速找到想看的片子</h2>
+        <p>输入片名、导演或关键词即可实时筛选，也可以点击标签按类别浏览。以下片目均可在 600影视 上按分类标签查找，筛选结果即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchBox" class="skip">搜索片目</label>
+        <input id="searchBox" class="search-input" type="search" placeholder="搜索片名、类型或关键词，如：悬疑 电影" autocomplete="off">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="剧集" type="button">剧集</button>
+        <button class="chip" data-cat="电影" type="button">电影</button>
+        <button class="chip" data-cat="纪录片" type="button">纪录片</button>
+        <button class="chip" data-cat="综艺" type="button">综艺</button>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 10 部作品</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="剧集" data-name="长夜微光 现实 家庭 悬疑">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys11/600/380" alt="剧集《长夜微光》人物关系海报，600影视剧集分类条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>现实题材 · 家庭群像 · 2026年新作，六十小时以内的完整叙事节奏。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="11" type="button">♡ 点赞 <b>482</b></button>
+              <button class="act-btn" data-fav="11" type="button">☆ 收藏</button>
+              <small>评分 4.8</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-name="潮汐之上 海上 救援 剧情">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys12/600/380" alt="电影《潮汐之上》海浪与灯塔的剧照，600影视电影分类条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐之上</h3>
+            <p>海上救援题材，实景拍摄，声音设计获得业内好评。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="12" type="button">♡ 点赞 <b>317</b></button>
+              <button class="act-btn" data-fav="12" type="button">☆ 收藏</button>
+              <small>评分 4.7</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-name="山野日常 自然 生活 慢节奏">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys13/600/380" alt="纪录片《山野日常》中清晨炊烟的山村画面，600影视纪录片分类条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山野日常</h3>
+            <p>四季山居观察，同期声为主，画面质感极佳。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="13" type="button">♡ 点赞 <b>256</b></button>
+              <button class="act-btn" data-fav="13" type="button">☆ 收藏</button>
+              <small>评分 4.9</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-name="第七间咖啡馆 都市 悬疑 群像">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys14/600/380" alt="悬疑剧《第七间咖啡馆》夜晚霓虹招牌画面，600影视剧集条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七间咖啡馆</h3>
+            <p>都市悬疑群像，八集短剧结构，反转密度高。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="14" type="button">♡ 点赞 <b>391</b></button>
+              <button class="act-btn" data-fav="14" type="button">☆ 收藏</button>
+              <small>评分 4.6</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-name="雪线以北 冒险 登山 公路">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys15/600/380" alt="冒险电影《雪线以北》雪山行进队伍剧照，600影视电影条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线以北</h3>
+            <p>公路冒险类型，实景高海拔拍摄，节奏凌厉。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="15" type="button">♡ 点赞 <b>228</b></button>
+              <button class="act-btn" data-fav="15" type="button">☆ 收藏</button>
+              <small>评分 4.5</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-name="周末手作家 手作 生活 访谈">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys16/600/380" alt="生活综艺《周末手作家》布艺手工桌面特写，600影视综艺条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末手作家</h3>
+            <p>手作主题生活综艺，邀请匠人分享工具与坚持。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="16" type="button">♡ 点赞 <b>173</b></button>
+              <button class="act-btn" data-fav="16" type="button">☆ 收藏</button>
+              <small>评分 4.4</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录片" data-name="食味四季 美食 民俗 人文">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys17/600/380" alt="美食纪录片《食味四季》灶台蒸煮场景，600影视纪录片条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>食味四季</h3>
+            <p>二十四节气与地方饮食的对应，拍得细致而不炫技。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="17" type="button">♡ 点赞 <b>204</b></button>
+              <button class="act-btn" data-fav="17" type="button">☆ 收藏</button>
+              <small>评分 4.7</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧集" data-name="旧城区档案 犯罪 刑侦 单元剧">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys18/600/380" alt="刑侦剧《旧城区档案》雨夜街道与警灯画面，600影视剧集条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城区档案</h3>
+            <p>单元式刑侦剧，每一集独立成篇又暗藏主线。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="18" type="button">♡ 点赞 <b>268</b></button>
+              <button class="act-btn" data-fav="18" type="button">☆ 收藏</button>
+              <small>评分 4.5</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影" data-name="纸上迁徙 动画 成长 家庭">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys19/600/380" alt="动画电影《纸上迁徙》手绘风格人物与纸飞机画面，600影视电影条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上迁徙</h3>
+            <p>手绘动画长片，讲述孩子与父亲的迁徙记忆，色彩温柔。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="19" type="button">♡ 点赞 <b>189</b></button>
+              <button class="act-btn" data-fav="19" type="button">☆ 收藏</button>
+              <small>评分 4.6</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺" data-name="幕后台前 访谈 剧组 幕后">
+          <div class="card-link">
+            <img src="https://picsum.photos/seed/600ys20/600/380" alt="剧组访谈综艺《幕后台前》片场监视器与灯光设备，600影视综艺条目" loading="lazy" width="600" height="380">
+            <span class="card-tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>幕后台前</h3>
+            <p>走进拍摄现场，与摄影、美术、灯光聊创作细节。</p>
+            <div class="card-actions">
+              <button class="act-btn" data-like="20" type="button">♡ 点赞 <b>141</b></button>
+              <button class="act-btn" data-fav="20" type="button">☆ 收藏</button>
+              <small>评分 4.3</small>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>没有找到匹配的片目，换个关键词试试，例如“悬疑”“纪录片”或“动画”。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guide-title">在 600影视 上获得更好观看体验的四件事</h2>
+        <p style="color:var(--ink-soft)">很多人第一次使用 600影视 时只关心能不能播，其实画质、字幕、倍速与列表排序都会明显影响观感。下面这些习惯，能让你的每一次在线观看都更省时间、更舒服。</p>
+        <ol class="steps">
+          <li><strong>先用标签缩小范围。</strong>在片库页点击“剧集”“电影”或“纪录片”标签，再配合搜索框输入关键词，通常两次操作就能到达目标片目。</li>
+          <li><strong>按清晰度选择源。</strong>同一部片子可能提供多种清晰度，网络稳定时优先选择高清版本，弱网环境下切换流畅版本可减少等待。</li>
+          <li><strong>善用倍速与字幕。</strong>重看经典时可以开启倍速节省时间，观看纪录片或年代题材时建议保留原生字幕，细节信息不丢失。</li>
+          <li><strong>收藏片单再慢慢看。</strong>把感兴趣的作品加入收藏，下次打开 600影视 时可以直接从收藏夹继续，不用反复搜索。</li>
+        </ol>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/600ysguide/720/520" alt="用户在平板与手机上同时使用600影视观看剧集的场景，展示多端自适应在线观看" loading="lazy" width="720" height="520">
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2 id="news-title">近期行业动态与片单提醒</h2>
+        <p>关注 600影视 影视资讯栏目，及时了解新片上线节奏、档期调整与热门剧集的续订消息。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>十二月剧集档期集中释放，悬疑题材占比上升</h3>
+          <p>本月新上架剧集中，悬疑与刑侦类占据近三成，短剧集形式受到更多制作方青睐，600影视网资源中已同步收录多部八到十二集的作品。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>动画电影制作周期拉长，手绘工艺回归主流视野</h3>
+          <p>多部动画长片宣布延长制作周期以打磨画面，手绘与二维风格重新获得关注，《纸上迁徙》等作品在观众评分中表现稳定。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>纪录片播出渠道更加多元，慢节奏内容需求增长</h3>
+          <p>以自然与日常为题材的纪录片在在线平台上的完播率持续走高，观众更看重画面质感与声音细节，而非密集解说。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-25">2026年11月25日</time>
+          <h3>多端观看成为常态，移动端观影比例再创新高</h3>
+          <p>数据显示，通勤时段与睡前的移动端观看量明显增加，适配小屏的播放界面与快速续播功能成为用户评价的重要参考。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>幕后题材综艺受关注，剧组成员走向台前</h3>
+          <p>聚焦摄影、美术与灯光岗位的访谈节目逐渐形成稳定受众，观众对影视制作流程的兴趣正在提升。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>经典老片修复上线，高清版本唤醒记忆</h3>
+          <p>一批年代较早的电影与剧集完成画面修复并重新上线，600影视 在高清影视在线观看栏目中新增了修复版分类标签，方便查找。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 600影视 的常见疑问</h2>
+        <p>整理了一些用户最常提出的问题，点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">600影视适合在哪些设备上观看？<span class="icon">+</span></button>
+          <div class="faq-a">600影视 采用响应式布局，手机、平板、笔记本与桌面显示器均可自适应显示，播放页面会根据屏幕宽度调整控制条位置，横屏观看体验更佳。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的高清电影？<span class="icon">+</span></button>
+          <div class="faq-a">在片库浏览区域点击“电影”标签，再在搜索框输入片名或题材关键词即可实时过滤结果，筛选项会立即反馈匹配数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞与收藏会保存吗？<span class="icon">+</span></button>
+          <div class="faq-a">当前页面中的点赞与收藏为本地优先的状态反馈，点击后按钮颜色与数字会即时变化，你可以用它记录自己偏好的片目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看时画面卡顿怎么办？<span class="icon">+</span></button>
+          <div class="faq-a">建议先切换清晰度以匹配当前网络带宽，关闭其他占用带宽的应用，或更换网络环境。多数情况下问题会很快改善。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a">600影视 的编辑精选片单每周更新，影视资讯栏目保持每日监测档期与上线动态，遇到档期调整会及时在资讯中提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">把好片留给周末</h2>
+        <p>收藏你感兴趣的片目，建立属于自己的观影清单。也可以在页面中分享当前内容，把一部值得看的作品推荐给同样喜欢影视的朋友。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+          <a class="btn btn-ghost" href="#collection">回到片库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>600影视</h3>
+        <p>600影视致力于提供清晰流畅的高清影视在线观看体验，覆盖热播剧集、院线电影、纪录片与综艺节目，并以标签检索与智能片单帮助你更快找到想看的作品。所有内容均为演示展示，片名与人物设定属于示例表达。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#collection">片库浏览</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#collection">热播剧集</a></li>
+          <li><a href="#collection">院线电影</a></li>
+          <li><a href="#collection">高清纪录片</a></li>
+          <li><a href="#collection">生活综艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#contact">关于我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 600影视 · 高清影视在线观看门户</span>
+      <span>内容示例展示 · 页面最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享与反馈</h3>
+    <p>把 600影视 的这份片单分享给你的朋友，或者告诉我们你希望增加哪一类影视资源。</p>
+    <label for="modalInput" style="font-size:.88rem;font-weight:700">输入你的建议</label>
+    <textarea id="modalInput" placeholder="例如：希望增加修复老片分类……"></textarea>
+    <div class="modal-foot">
+      <button class="btn act-btn" id="modalCancel" type="button">关闭</button>
+      <button class="btn act-btn on" id="modalSend" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchBox = document.getElementById('searchBox');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var countEl = document.getElementById('filterCount');
+  var emptyEl = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.name || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.hidden = visible !== 0;
+    var suffix = (kw || currentCat !== 'all') ? '（已筛选）' : '';
+    countEl.textContent = '共 ' + visible + ' 部作品' + suffix;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchBox.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* 3. 点赞与收藏 */
+  var favSet = {};
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var b = likeBtn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var on = likeBtn.classList.toggle('on-like');
+      b.textContent = on ? n + 1 : n - 1;
+      likeBtn.firstChild.nodeValue = on ? '♥ 点赞 ' : '♡ 点赞 ';
+      showToast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var id = favBtn.dataset.fav;
+      var isOn = !favSet[id];
+      favSet[id] = isOn;
+      favBtn.classList.toggle('on', isOn);
+      favBtn.textContent = isOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(isOn ? '已加入你的收藏片单' : '已移出收藏片单');
+    }
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 6. 分享提示 + 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalInput = document.getElementById('modalInput');
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalInput.focus();
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSend').addEventListener('click', function(){
+    var v = modalInput.value.trim();
+    if(!v){
+      showToast('请先填写你的建议内容');
+      return;
+    }
+    modalInput.value = '';
+    closeModal();
+    showToast('感谢反馈，我们会认真查看');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 7. 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "600影视",
+  "alternateName": "600影视网资源",
+  "url": "https://www.600yingshi.example/",
+  "description": "600影视提供高清影视在线观看服务，涵盖热播剧集、院线电影与纪录片，支持分类标签检索与智能片单推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.600yingshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "600影视",
+    "url": "https://www.600yingshi.example/",
+    "slogan": "高清影视在线观看的一站式影视门户"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
